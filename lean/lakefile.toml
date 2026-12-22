@@ -1,0 +1,10 @@
+name = "erdos611"
+defaultTargets = ["E611"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "E611"
